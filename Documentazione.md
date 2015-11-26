@@ -1,4 +1,4 @@
-# ## 1. Scopo:
+## 1. Scopo:
 Ricavare dal servizio di Geocoding di Google le informazioni relative ad un luogo (latitudine, longitudine) e il meteo del luogo stesso tramite un servizio di providing OpenWeatherMap.
 
 ##2. Architettura e Design:
