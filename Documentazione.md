@@ -1,17 +1,23 @@
-## 1. Scopo:
-Ricavare dal servizio di Geocoding di Google le informazioni relative ad un luogo (latitudine, longitudine) e il meteo del luogo stesso tramite un servizio di providing OpenWeatherMap.
+## Requisiti tecnici
+* NetBeans 8.0.2
+* Linguaggio: Java
+* Interfaccia: Java-swing
+* Funzioni esterne: Geocoding e OpenWeather
+* API: XPath, parser
 
-##2. Architettura e Design:
-Il software è sviluppato in Java e diviso in una parte grafica, rappresentante l'output per l'utente finale, e il codice sorgente diviso in classi e metodi.
+## Istruzioni 
+Aprire il progetto tramite NetBeans ed eseguirlo. Nella prima schermata è richiesto, se necessario, l'inserimento del proxy di rete altrimenti utilizzare l'apposita voce e continuare senza l'inserimento. Nella schermata seguente verrà richiesto di inserire il nome, anche approssimato, del luogo di cui si richiedono le caratteristiche. Latitudine, longitudine, temperatura attuale, temperatura minima, temperatura massima e condizione del cielo sono le informazioni ricavabili dal programma. Una volta inserito il nome desiderato compariranno i luoghi con il relativo nominativo e l'utente dovrà scegliere il risultato desiderato cliccandoci sopra. A questo punto compariranno le relative informazioni legate al posto e, tramite il bottone indietro, si può tornare alla schermata di ricerca del posto.
 
-## 3. Documentazione Tecnica:
-Nel software sono presenti varie classi ognuna con un obiettivo ben preciso:
-* La classe ProxyAuthentication connette il programma al proxy della rete in modo tale da garantirne l'accesso.
-* La classe Connessione fornisce un collegamento tra il programma e il sito web di Geocoding di Google. L'utente passerà a questa classe il luogo da cercare mentre questa ritornerà come valore il documento XML ottenuto dal sito di Geocoding con tutti i risultati trovati (Più luoghi hanno lo stesso nome) e verrà salvato su un documento XML locale.
-* Tramite la classe XPath si possono ottenere le informazioni richieste dall'utente dal documento XML locale sfruttando il fatto che esso è ordinato gerarchicamente.
+## Strumenti e librerie utilizzati
 
-## 4. Documentazione Utente
-Nella prima schermata l'utente dovrà inserire il nome e la password per accedere alle rete tramite proxy. Nella successiva schermata è richiesto l'inserimento della località da cui si desidera ottenere informazioni. Nella schermata finale vengono riprodotti i risultati della ricerca dove l'utente sceglierà il risultato desiderato.
+# Geocoding
+Geocoding è un sito fornito da Google che effettua un servizio di ricerca e descrizione di una città o paese. I dati ricavati sono nel formato tipico dell'xml e tramite l'uso della libreria XPath si possono ottenere le informazioni desiderate.
 
-## 5. Documentazione Marketing
-Scarica questo progetto!
+# OpenWeather
+OpenWeather è un servizio di providing che provvede alla fornitura di un documento xml contenente i dati relativi al tempo atmosferico e alle temperature di un determinato posto. Tramite l'XPath si possono ottenere le informazioni desiderate.
+
+# XPath
+E' un'API o libreria di sistema che sfruttando l'organizzazione gerarchica del formato del documento xml permette tramite l'uso del carattere "/" lo spostamento tra i nodi dell'albero mentre tramite alcune funzioni come "text()" permette l'interpretazione dei dati contenuti nei tag.
+
+# Parser
+Un parser XML è una libreria di sistema che modifica il documento xml in modo da ottenere una struttura utilizzabile dall'XPath per la ricerca di informazioni.
