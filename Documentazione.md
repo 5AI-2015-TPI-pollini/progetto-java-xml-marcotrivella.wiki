@@ -21,3 +21,13 @@ E' un'API o libreria di sistema che sfruttando l'organizzazione gerarchica del f
 
 ## Parser
 Un parser XML è una libreria di sistema che modifica il documento xml in modo da ottenere una struttura utilizzabile dall'XPath per la ricerca di informazioni.
+
+#Struttura del software
+
+## Il software è raggruppato in 3 package:
+1. jxg.GUI
+Contiene i quattro frame che definiscono l'interfaccia grafica e sono rispettivamente la definizione del proxy, la ricerca di una località, la scelta tra i risultati ottenuti e le informazioni relative alla località scelta
+2. jxg.internet
+Questo package contiene la parte relative alle connessioni che vengono aperte con un oggeto URL e URLConnection. Questo package inoltre contiene la classe che gestice il proxy
+3. jxg.meteo
+Questo package contiene la classe Luogo e Meteo e le rispettivi classi con il compito di gestire tramite l'XPath i documenti xml. Luogo si riferisce al sito di Geocoding mentre Meteo all'OpenWeather.
