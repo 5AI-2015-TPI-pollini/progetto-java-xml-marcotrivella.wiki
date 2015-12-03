@@ -1,5 +1,5 @@
 ## Requisiti tecnici
-* NetBeans 8.0.2
+* NetBeans IDE 8.0.2
 * Linguaggio: Java
 * Interfaccia: Java-swing
 * Funzioni esterne: Geocoding e OpenWeather
